@@ -1,0 +1,31 @@
+# Build products and local runs
+/release/
+/dist/
+/bin/
+*.exe
+*.exe~
+*.test
+*.test.exe
+*.out
+*.prof
+*.zip
+*.log
+*.dmp
+*.etl
+*.csv
+/history.json
+/runs.json
+/Quarantine/
+/captures/
+
+# Developer-local files and credentials
+.env
+.env.*
+*.key
+*.pfx
+*.p12
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

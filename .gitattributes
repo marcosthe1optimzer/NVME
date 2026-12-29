@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+*.syso binary
+vendor/** linguist-vendored
+docs/coverage.json linguist-generated
