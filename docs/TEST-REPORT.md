@@ -1,5 +1,15 @@
 # NVME 1.5.4 verification
 
+## Public source import
+
+[Pull request #1](https://github.com/marcosthe1optimzer/NVME/pull/1) includes the driver and diagnostics row metadata and regression coverage. The [first hosted run](https://github.com/marcosthe1optimzer/NVME/actions/runs/52476219777) passed Linux race tests, Windows x64 tests with and without desktop fixtures, and the NSIS package build. The workflow runs again on each pull request update. Consult the checks on the exact commit you intend to use.
+
+Local checks on the imported code under Wine passed 23 desktop tests with the two fixture-only tests skipped, then all 25 with fixtures enabled. The expanded rendering fixture checked replacement startup entries, duplicate drivers, focus after reordering and an empty inventory. The CLI returned 158 unique entries and six profiles. Catalog titles, categories, descriptions and warnings matched the coverage file. The installer payloads, offline guide and license files matched the build inputs.
+
+These checks do not exercise a physical GPU, interactive Windows setup or Narrator. The historical results below describe earlier snapshots.
+
+## Before the driver row changes
+
 **Unsigned Windows x64 preview.** Codex integrated the Sonnet desktop changes into a verified copy of NVME 1.5.3. All tests below used Linux or an isolated Windows compatibility environment with Wine. The Windows UI Automation provider is still outstanding. The app now records read-only control descriptions internally.
 
 ## Checks on the submitted patch

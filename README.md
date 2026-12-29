@@ -7,6 +7,9 @@
   Windows 11 &amp; Windows 10 22H2 · x64 · Go · <a href="LICENSE">MIT</a>
 </p>
 <p align="center">
+  <a href="https://github.com/marcosthe1optimzer/NVME/actions/workflows/windows.yml"><img alt="Latest verification on main" src="https://github.com/marcosthe1optimzer/NVME/actions/workflows/windows.yml/badge.svg?branch=main"></a>
+</p>
+<p align="center">
   <a href="docs/USER-GUIDE.md">User guide</a> ·
   <a href="#build-on-windows">Build</a> ·
   <a href="docs/SAFETY.md">Safety</a> ·
@@ -35,13 +38,17 @@ NVME is a Windows desktop optimizer for people who want to see what a setting ch
 | Area | What NVME shows |
 | --- | --- |
 | Optimize and Conveniences | 158 catalog entries, including 15 experiments. Availability depends on Windows, hardware and policy. |
-| Power and Games | The active plan, individual AC settings and how closely a plan matches the NVME targets. A score measures configuration, not FPS. |
+| Power and Games | The active plan, individual AC settings and how closely a plan matches the NVME targets. The score describes settings. Benchmark games separately to measure FPS. |
 | Drivers and Diagnostics | Detected hardware and driver details, with duplicate packages grouped together. NVME does not install drivers. |
 | Timers and Benchmarks | Timer wake-up error and PresentMon frame-time comparisons. Neither measures end-to-end input latency. |
 | Network and Security | Connection checks, temporary per-game QoS rules, Defender and firewall readings. Network checks require consent. |
 | Cleanup and Recovery | Review eligible temporary files, move them to quarantine and restore them. A move on the same volume frees no disk space. |
 
 [Setting reference](docs/SCREENSHOT-SETTINGS.md) · [Compatibility](docs/COMPATIBILITY.md) · [Test evidence and limitations](docs/TEST-REPORT.md)
+
+## Get a preview build
+
+Open [Verify NVME](https://github.com/marcosthe1optimzer/NVME/actions/workflows/windows.yml?query=branch%3Amain), choose a successful run on `main` and scroll to **Artifacts**. Signed-in GitHub users can download the unsigned Windows x64 bundle for 14 days after a build. Extract it before running the app. The bundle includes the full guide and checksums. A checksum can detect a damaged download but cannot verify the publisher.
 
 ## Build on Windows
 
