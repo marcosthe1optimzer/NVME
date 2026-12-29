@@ -78,7 +78,73 @@ func TestDriverMetadataAllocations(t *testing.T) {
 		semantics = semantics[:0]
 		describeDriver(d, "Adapter    /    Net", "summary", 1)
 	})
+	t.Logf("Measured %.2f allocations per named single driver row with preallocated metadata storage", got)
 	if got > 3 {
 		t.Fatal("allocations per row", got)
 	}
+}
+
+// Use the production GDI renderer with synthetic data. The fixture in
+// TestKeyboardLayout owns the device context and validates each frame.
+func testDrawnInventoryRows(t *testing.T, open func(string), frame func()) {
+	t.Helper()
+	savedData, savedDrivers := data, drivers
+	defer func() { data = savedData; setDrivers(savedDrivers) }()
+	startupPath := `C:\Users\sample\demo.exe`
+	data = map[string][]string{
+		"Windows":        {"Test OS"},
+		"Startup":        {"Sample startup", startupPath},
+		"Windows Update": {"Sample package"},
+	}
+	lookup := func(name, desc string) semantic {
+		t.Helper()
+		for _, m := range semantics {
+			if m.name == name {
+				if m.role != "button" || !m.enabled || find(hits, m.id) < 0 || !strings.Contains(m.description, desc) {
+					t.Fatalf("wrong reading for %s: %+v", name, m)
+				}
+				return m
+			}
+		}
+		t.Fatalf("missing %q on %s", name, page)
+		return semantic{}
+	}
+	open("Diagnostics")
+	lookup("Windows", "Test OS")
+	lookup("Startup, 1 of 2", "Sample startup")
+	m := lookup("Startup, 2 of 2", startupPath)
+	cur, focus = m.id, find(hits, m.id)
+	frame()
+	data["Startup"] = []string{"Replacement"}
+	frame()
+	if focus != -1 || cur != "" {
+		t.Fatal("removed startup item retained focus")
+	}
+	lookup("Startup", "Replacement")
+	t.Log("Drawn Diagnostics readings matched controls, hid the path in the name, and cleared focus on replacement")
+	adapter := platform.Driver{Name: "Example adapter", Class: "Net", Status: "OK", Code: "0", Version: "1.2", ID: "PCI-01"}
+	unnamed := platform.Driver{Class: "USB", Status: "OK", Code: "0", ID: `USB\VID_0011`, INF: `C:\Users\sample\oem19.inf`}
+	setDrivers([]platform.Driver{adapter, adapter, unnamed})
+	open("Drivers")
+	lookup("Windows Update", "Sample package")
+	lookup("Unnamed device oem19.inf, USB", "No matching driver")
+	m = lookup("Example adapter, Net, 2 identical records", "2 identical records")
+	cur, focus = m.id, find(hits, m.id)
+	frame()
+	setDrivers([]platform.Driver{unnamed, adapter})
+	frame()
+	if lookup("Example adapter, Net", "1.2").id != m.id || cur != m.id {
+		t.Fatal("reorder or duplicate count changed identity")
+	}
+	setDrivers(nil)
+	frame()
+	if focus != -1 || cur != "" {
+		t.Fatal("empty inventory left a driver selected")
+	}
+	for _, m := range semantics {
+		if strings.HasPrefix(m.id, "Drivers\x00device:") {
+			t.Fatal("metadata remained after removal")
+		}
+	}
+	t.Log("Drawn Drivers and Windows Update rows, INF basename, duplicate count, focus on reorder and empty inventory passed")
 }

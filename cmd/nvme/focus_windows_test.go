@@ -288,6 +288,7 @@ func TestKeyboardLayout(t *testing.T) {
 		focus, cur = j, hits[j].id
 		frame()
 	}
+	testDrawnInventoryRows(t, open, frame)
 	open("Optimize")
 	testDrawnRescan(t, frame, set, key)
 	open("Drivers")
