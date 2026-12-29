@@ -1,0 +1,50 @@
+accel pointer|Enable 1:1 Pixel Mouse Movements
+usb|Disable USB Selective Suspend,Tune PowerPlan For lower USB latency
+sata|Disable HHD Parking,Disable HDD Parking,Disable HIPM Parking,Disable DIPM Parking,Disable SATA Link Power Management
+disk|Disable Storage Idle Timeout
+epp|Set Energy Performance Preference
+min max|Set Minimum and Maximum Processor State,Optimize CPU Throttle States
+pcie|Disable PCIe ASPM
+searchlocal|Search Box Local
+searchaad searchmsa|Search Cloud Off
+silent|Silent App Installs Off
+sticky|StickyKeys Guard
+suggest welcome locktips settings|Nudge Blocker
+accel pointer|Raw Aim Curve
+usb|USB Power Saving
+vrr|Variable Refresh Rate
+window|Optimizations for Windowed Games
+alttab|Alt-Tab Style
+widgets|Widgets and News
+voice-off|Voice Activation Off
+feedback-off|Feedback frequency
+fs-fortnite fs-roblox fs-valorant fs-cs2|Disable fullscreen optimizations
+gpu-fortnite gpu-roblox gpu-valorant gpu-cs2|High performance graphics
+sync-theme sync-language sync-windows sync-access sync-browser|Cloud Sync Off
+start-discord start-steam start-spotify start-battle start-epic|Startup apps
+
+widgets|Turn Off Windows Widgets
+sense|Configure Storage Sense Cleanup Rules Automatic Deletion
+wer|Disable Windows Error Reporting Crash Reports
+app-location|Disable Location Tracking Apps
+game-dvr capture history pad|Turn Off Game DVR and Xbox Bar background recording overlay
+ink typingdata|Disable Handwriting Typing Data Collection
+contact-learning ink typingdata|Disable Input Personalization
+personal|Disable Tailored Experiences
+start|Disable App Launch Tracking
+feedback-off|Stop Windows Feedback Prompts
+ads|Disable Advertising ID
+settings settings-offers|Block Suggested Content in Settings
+spotlight locktips|Disable Lock Screen Spotlight
+silent|Block Silently Installed Apps
+preinstall start-offers|Disable Pre-installed App Suggestions
+search-web|Disable Bing Web Results in Search
+searchlocal|Disable Search Highlights
+cloud|Disable Clipboard Cloud Sync
+clip|Disable Clipboard History
+sync-theme sync-windows sync-credentials sync-browser sync-access sync-language|Disable Windows Settings Sync Passwords
+copilot-pane legacy-copilot|Turn Off Microsoft Copilot AI
+fs-fortnite fs-roblox fs-cs2 fs-valorant|Disable Fullscreen Optimizations
+glass|Disable Desktop Window Manager Transparency DWM
+delay rate|Optimize Keyboard Repeat Rate Delay
+sticky filterkeys togglekeys|Disable Sticky Keys Accessibility Hotkeys

@@ -1,0 +1,20 @@
+name: Setting request
+description: Propose a Windows setting or an improvement to an existing one.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would this help you do?
+      description: Give a concrete use case and any Windows version or hardware requirements.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Windows support and tradeoffs
+      description: Link official documentation if available. Describe any features that could stop working.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verification and recovery
+      description: How could someone measure the result and return to the original state?

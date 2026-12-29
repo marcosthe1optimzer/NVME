@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible problem with NVME.
+body:
+  - type: markdown
+    attributes:
+      value: Keep personal information and raw diagnostics out of issues. For security reports, follow [SECURITY.md](https://github.com/marcosthe1optimzer/NVME/blob/main/SECURITY.md).
+  - type: input
+    id: environment
+    attributes:
+      label: NVME version and Windows build
+      placeholder: e.g. NVME 1.5.4, Windows 11 x64, build number
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Which page or setting did you use? Include display scale and text size for layout problems.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result
+      description: Include any warning shown and whether a rescan changed the result.
+    validations:
+      required: true
