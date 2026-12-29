@@ -10,6 +10,7 @@
   <a href="https://github.com/marcosthe1optimzer/NVME/actions/workflows/windows.yml"><img alt="Latest verification on main" src="https://github.com/marcosthe1optimzer/NVME/actions/workflows/windows.yml/badge.svg?branch=main"></a>
 </p>
 <p align="center">
+  <a href="#download-nvme-154">Download</a> ·
   <a href="docs/USER-GUIDE.md">User guide</a> ·
   <a href="#build-on-windows">Build</a> ·
   <a href="docs/SAFETY.md">Safety</a> ·
@@ -21,6 +22,14 @@ NVME is a Windows desktop optimizer for people who want to see what a setting ch
 
 > [!IMPORTANT]
 > **1.5.4 is an unsigned preview.** Try it in a disposable Windows VM first. Setup and scans apply no optimizations. Some actions can clear existing history or interrupt services. Read the warning on each card. Uninstalling leaves settings in place.
+
+## Download NVME 1.5.4
+
+**[Windows x64 installer](https://github.com/marcosthe1optimzer/NVME/releases/download/v1.5.4/NVME-Setup.exe)** · [Portable ZIP](https://github.com/marcosthe1optimzer/NVME/releases/download/v1.5.4/NVME-1.5.4-windows-x64-unsigned.zip) · [SHA-256 checksums](https://github.com/marcosthe1optimzer/NVME/releases/download/v1.5.4/SHA256SUMS.txt) · [Release notes](https://github.com/marcosthe1optimzer/NVME/releases/tag/v1.5.4)
+
+No GitHub account is required. Use the installer to choose a folder or extract the ZIP and start `NVME.exe` as a standard user. Windows may show **Unknown publisher** because these files are unsigned. Keep Windows protections enabled.
+
+To check the installer, run `Get-FileHash .\NVME-Setup.exe -Algorithm SHA256` in PowerShell and compare the result with the linked checksums. A matching hash confirms file integrity. It cannot verify publisher identity.
 
 ![NVME Optimize showing Game Mode, recording options and the review queue](docs/screens/NVME-Optimize.png)
 
@@ -46,9 +55,7 @@ NVME is a Windows desktop optimizer for people who want to see what a setting ch
 
 [Setting reference](docs/SCREENSHOT-SETTINGS.md) · [Compatibility](docs/COMPATIBILITY.md) · [Test evidence and limitations](docs/TEST-REPORT.md)
 
-## Get a preview build
-
-Open [Verify NVME](https://github.com/marcosthe1optimzer/NVME/actions/workflows/windows.yml?query=branch%3Amain), choose a successful run on `main` and scroll to **Artifacts**. Signed-in GitHub users can download the unsigned Windows x64 bundle for 14 days after a build. Extract it before running the app. The bundle includes the full guide and checksums. A checksum can detect a damaged download but cannot verify the publisher.
+The [Windows release check](https://github.com/marcosthe1optimzer/NVME/actions/runs/52487947194) tested a clean silent install into a custom folder, verified the installed files and read all 158 settings and six profiles through the CLI. Interactive setup, hardware behavior and game performance still need testing.
 
 ## Build on Windows
 
