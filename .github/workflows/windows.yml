@@ -60,7 +60,16 @@ jobs:
         shell: pwsh
         run: |
           $env:NVME_PS_FIXTURE = (Get-Command pwsh.exe).Source
+          $before = @{}
+          foreach ($key in 'GOOS','GOARCH','CGO_ENABLED','GOFLAGS','GOTOOLCHAIN','NVME_FIXTURE') {
+            $before[$key] = [Environment]::GetEnvironmentVariable($key)
+          }
           ./Build-Windows.ps1
+          foreach ($key in $before.Keys) {
+            if ($before[$key] -cne [Environment]::GetEnvironmentVariable($key)) {
+              throw "Build changed the caller's $key"
+            }
+          }
       - name: Retain unsigned builds from main
         if: github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6

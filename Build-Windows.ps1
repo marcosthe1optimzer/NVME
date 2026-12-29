@@ -7,6 +7,11 @@ function Invoke-NvmeBuildStep([string]$Program, [string[]]$Arguments) {
     & $Program @Arguments
     if ($LASTEXITCODE -ne 0) { throw "$Program failed with exit code $LASTEXITCODE" }
 }
+# Environment variables are process-wide even when this script runs in a child scope.
+$previous = @{}
+foreach ($name in 'GOTOOLCHAIN','GOOS','GOARCH','CGO_ENABLED','GOFLAGS','NVME_FIXTURE') {
+    $previous[$name] = [Environment]::GetEnvironmentVariable($name)
+}
 Push-Location $PSScriptRoot
 try {
     if (-not [Environment]::Is64BitOperatingSystem -or $env:OS -ne 'Windows_NT') { throw "Build on Windows x64" }
@@ -43,4 +48,11 @@ try {
     Write-Host "Unsigned NVME build written to $out"
 } finally {
     Pop-Location
+    foreach ($name in $previous.Keys) {
+        if ($null -eq $previous[$name]) {
+            Remove-Item -LiteralPath "Env:$name" -ErrorAction SilentlyContinue
+        } else {
+            [Environment]::SetEnvironmentVariable($name, $previous[$name])
+        }
+    }
 }
