@@ -1,0 +1,96 @@
+=== RUN   TestMinimumSizeFitsWorkArea
+    display_windows_test.go:39: Tested 49 work area and scaling combinations including 1080p at 175%
+--- PASS: TestMinimumSizeFitsWorkArea (0.00s)
+=== RUN   TestMonitorWorkArea
+--- PASS: TestMonitorWorkArea (0.10s)
+=== RUN   TestIndependentDrafts
+--- PASS: TestIndependentDrafts (0.00s)
+=== RUN   TestEscapeDraftsAndFilters
+--- PASS: TestEscapeDraftsAndFilters (0.00s)
+=== RUN   TestTraversal
+--- PASS: TestTraversal (0.00s)
+=== RUN   TestStaleAndReturn
+--- PASS: TestStaleAndReturn (0.00s)
+=== RUN   TestActivationChar
+--- PASS: TestActivationChar (0.00s)
+=== RUN   TestPrimaryContrastAndOutline
+    focus_windows_test.go:63: c91a70 contrast 5.038
+    focus_windows_test.go:63: d01a72 contrast 4.781
+--- PASS: TestPrimaryContrastAndOutline (0.00s)
+=== RUN   TestRevealBoundaries
+--- PASS: TestRevealBoundaries (0.00s)
+=== RUN   TestAmbiguousActions
+--- PASS: TestAmbiguousActions (0.00s)
+=== RUN   TestKeyboardLayout
+    focus_windows_test.go:98: set NVME_FIXTURE=1 for the Windows drawing fixture
+--- SKIP: TestKeyboardLayout (0.00s)
+=== RUN   TestReportedVsQueued
+--- PASS: TestReportedVsQueued (0.00s)
+=== RUN   TestRescanInvalidation
+--- PASS: TestRescanInvalidation (0.00s)
+=== RUN   TestSurfaceCoverage
+--- PASS: TestSurfaceCoverage (0.00s)
+=== RUN   TestSemanticsDisabledQueuedAndRescan
+--- PASS: TestSemanticsDisabledQueuedAndRescan (0.00s)
+=== RUN   TestTextScaleZoomStaysInsideWorkArea
+--- PASS: TestTextScaleZoomStaysInsideWorkArea (0.00s)
+=== RUN   TestRefitAfterMinimizeOrMaximize
+--- PASS: TestRefitAfterMinimizeOrMaximize (0.00s)
+=== RUN   TestSizeMessageKeepsTimerCancel
+--- PASS: TestSizeMessageKeepsTimerCancel (0.00s)
+=== RUN   TestReadTextPercent
+    textscale_windows_test.go:56: requires disposable registry fixture
+--- SKIP: TestReadTextPercent (0.00s)
+=== RUN   TestContrastReadings
+--- PASS: TestContrastReadings (0.00s)
+PASS
+ok  	nvme/cmd/nvme	8.716s
+=== RUN   TestMinimumSizeFitsWorkArea
+    display_windows_test.go:39: Tested 49 work area and scaling combinations including 1080p at 175%
+--- PASS: TestMinimumSizeFitsWorkArea (0.00s)
+=== RUN   TestMonitorWorkArea
+--- PASS: TestMonitorWorkArea (0.10s)
+=== RUN   TestIndependentDrafts
+--- PASS: TestIndependentDrafts (0.00s)
+=== RUN   TestEscapeDraftsAndFilters
+--- PASS: TestEscapeDraftsAndFilters (0.00s)
+=== RUN   TestTraversal
+--- PASS: TestTraversal (0.00s)
+=== RUN   TestStaleAndReturn
+--- PASS: TestStaleAndReturn (0.00s)
+=== RUN   TestActivationChar
+--- PASS: TestActivationChar (0.00s)
+=== RUN   TestPrimaryContrastAndOutline
+    focus_windows_test.go:63: c91a70 contrast 5.038
+    focus_windows_test.go:63: d01a72 contrast 4.781
+--- PASS: TestPrimaryContrastAndOutline (0.00s)
+=== RUN   TestRevealBoundaries
+--- PASS: TestRevealBoundaries (0.00s)
+=== RUN   TestAmbiguousActions
+--- PASS: TestAmbiguousActions (0.00s)
+=== RUN   TestKeyboardLayout
+    focus_windows_test.go:205: All pages rendered with unique controls
+    focus_windows_test.go:270: Dark and light contrast palette fixtures and cache resets passed
+    focus_windows_test.go:410: Reached last of 500 drivers and 10000 temp files. Removal, reorder and replacement checks passed
+    focus_windows_test.go:509: GDI reflow retained the focused card at 100%, 125%, 150%, 200%, 225%
+--- PASS: TestKeyboardLayout (3.16s)
+=== RUN   TestReportedVsQueued
+--- PASS: TestReportedVsQueued (0.00s)
+=== RUN   TestRescanInvalidation
+--- PASS: TestRescanInvalidation (0.00s)
+=== RUN   TestSurfaceCoverage
+--- PASS: TestSurfaceCoverage (0.00s)
+=== RUN   TestSemanticsDisabledQueuedAndRescan
+--- PASS: TestSemanticsDisabledQueuedAndRescan (0.00s)
+=== RUN   TestTextScaleZoomStaysInsideWorkArea
+--- PASS: TestTextScaleZoomStaysInsideWorkArea (0.00s)
+=== RUN   TestRefitAfterMinimizeOrMaximize
+--- PASS: TestRefitAfterMinimizeOrMaximize (0.00s)
+=== RUN   TestSizeMessageKeepsTimerCancel
+--- PASS: TestSizeMessageKeepsTimerCancel (0.00s)
+=== RUN   TestReadTextPercent
+--- PASS: TestReadTextPercent (0.00s)
+=== RUN   TestContrastReadings
+--- PASS: TestContrastReadings (0.00s)
+PASS
+ok  	nvme/cmd/nvme	11.834s

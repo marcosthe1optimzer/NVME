@@ -1,0 +1,579 @@
+ok  	nvme/internal/bench	0.008s
+ok  	nvme/internal/engine	0.960s
+ok  	nvme/internal/platform	1.509s
+ok  	nvme/internal/profiles	0.002s
+ok  	nvme/internal/timing	0.001s
+ok  	nvme/internal/bench	1.048s
+ok  	nvme/internal/engine	2.334s
+ok  	nvme/internal/platform	1.037s
+ok  	nvme/internal/profiles	1.012s
+ok  	nvme/internal/timing	1.011s
+=== RUN   TestOnlyReviewedMachineExperiments
+--- PASS: TestOnlyReviewedMachineExperiments (0.00s)
+=== RUN   TestMachineIDs
+--- PASS: TestMachineIDs (0.00s)
+=== RUN   TestDriverJoin
+--- PASS: TestDriverJoin (0.00s)
+=== RUN   TestMissingProvider
+--- PASS: TestMissingProvider (0.00s)
+=== RUN   TestDefenderPreferences
+=== RUN   TestDefenderPreferences/realtime
+=== RUN   TestDefenderPreferences/behavior
+=== RUN   TestDefenderPreferences/downloads
+=== RUN   TestDefenderPreferences/scripts
+=== RUN   TestDefenderPreferences/fresh
+=== RUN   TestDefenderPreferences/network
+=== RUN   TestDefenderPreferences/pua
+=== RUN   TestDefenderPreferences/folders
+=== RUN   TestDefenderPreferences/archives
+=== RUN   TestDefenderPreferences/usb
+=== RUN   TestDefenderPreferences/email
+=== RUN   TestDefenderPreferences/shares
+=== RUN   TestDefenderPreferences/mapped
+=== RUN   TestDefenderPreferences/catchup-quick
+=== RUN   TestDefenderPreferences/catchup-full
+--- PASS: TestDefenderPreferences (0.00s)
+    --- PASS: TestDefenderPreferences/realtime (0.00s)
+    --- PASS: TestDefenderPreferences/behavior (0.00s)
+    --- PASS: TestDefenderPreferences/downloads (0.00s)
+    --- PASS: TestDefenderPreferences/scripts (0.00s)
+    --- PASS: TestDefenderPreferences/fresh (0.00s)
+    --- PASS: TestDefenderPreferences/network (0.00s)
+    --- PASS: TestDefenderPreferences/pua (0.00s)
+    --- PASS: TestDefenderPreferences/folders (0.00s)
+    --- PASS: TestDefenderPreferences/archives (0.00s)
+    --- PASS: TestDefenderPreferences/usb (0.00s)
+    --- PASS: TestDefenderPreferences/email (0.00s)
+    --- PASS: TestDefenderPreferences/shares (0.00s)
+    --- PASS: TestDefenderPreferences/mapped (0.00s)
+    --- PASS: TestDefenderPreferences/catchup-quick (0.00s)
+    --- PASS: TestDefenderPreferences/catchup-full (0.00s)
+=== RUN   TestProtectionChecks
+--- PASS: TestProtectionChecks (0.00s)
+=== RUN   TestGameQoS
+=== RUN   TestGameQoS/fortnite
+=== RUN   TestGameQoS/roblox
+=== RUN   TestGameQoS/cs2
+=== RUN   TestGameQoS/valorant
+--- PASS: TestGameQoS (0.00s)
+    --- PASS: TestGameQoS/fortnite (0.00s)
+    --- PASS: TestGameQoS/roblox (0.00s)
+    --- PASS: TestGameQoS/cs2 (0.00s)
+    --- PASS: TestGameQoS/valorant (0.00s)
+=== RUN   TestReadOnlyPowerShellFixtures
+    policies_test.go:224: requires portable pwsh
+--- SKIP: TestReadOnlyPowerShellFixtures (0.00s)
+=== RUN   TestAdminReviewRechecks
+--- PASS: TestAdminReviewRechecks (0.00s)
+=== RUN   TestQoSOwnership
+--- PASS: TestQoSOwnership (0.00s)
+=== RUN   TestVerifiedScanOptions
+--- PASS: TestVerifiedScanOptions (0.00s)
+=== RUN   TestGraphicsField
+--- PASS: TestGraphicsField (0.00s)
+=== RUN   TestShortcutPreservesBits
+--- PASS: TestShortcutPreservesBits (0.00s)
+=== RUN   TestHardwareVisibility
+--- PASS: TestHardwareVisibility (0.00s)
+=== RUN   TestFirewallTruth
+--- PASS: TestFirewallTruth (0.00s)
+=== RUN   TestFilteredWireless
+--- PASS: TestFilteredWireless (0.00s)
+=== RUN   TestIsolatedWindowsRegistry
+--- PASS: TestIsolatedWindowsRegistry (0.02s)
+=== RUN   TestAdminReadOnly
+--- PASS: TestAdminReadOnly (0.00s)
+=== RUN   TestOldBuild
+--- PASS: TestOldBuild (0.00s)
+=== RUN   TestTempQuarantine
+--- PASS: TestTempQuarantine (0.01s)
+=== RUN   TestCancelAdministratorCheck
+--- PASS: TestCancelAdministratorCheck (0.00s)
+=== RUN   TestAllUserValues
+=== RUN   TestAllUserValues/game
+=== RUN   TestAllUserValues/capture
+=== RUN   TestAllUserValues/history
+=== RUN   TestAllUserValues/mic
+=== RUN   TestAllUserValues/audio
+=== RUN   TestAllUserValues/pad
+=== RUN   TestAllUserValues/hints
+=== RUN   TestAllUserValues/pointer
+=== RUN   TestAllUserValues/accel
+=== RUN   TestAllUserValues/trails
+=== RUN   TestAllUserValues/snap
+=== RUN   TestAllUserValues/wheel
+=== RUN   TestAllUserValues/double
+=== RUN   TestAllUserValues/hover
+=== RUN   TestAllUserValues/delay
+=== RUN   TestAllUserValues/rate
+=== RUN   TestAllUserValues/glass
+=== RUN   TestAllUserValues/animate
+=== RUN   TestAllUserValues/drag
+=== RUN   TestAllUserValues/menus
+=== RUN   TestAllUserValues/shadow
+=== RUN   TestAllUserValues/taskanim
+=== RUN   TestAllUserValues/apps
+=== RUN   TestAllUserValues/system
+=== RUN   TestAllUserValues/accent
+=== RUN   TestAllUserValues/expand
+=== RUN   TestAllUserValues/ext
+=== RUN   TestAllUserValues/hidden
+=== RUN   TestAllUserValues/thumb
+=== RUN   TestAllUserValues/checks
+=== RUN   TestAllUserValues/status
+=== RUN   TestAllUserValues/compact
+=== RUN   TestAllUserValues/fullpath
+=== RUN   TestAllUserValues/home
+=== RUN   TestAllUserValues/sync
+=== RUN   TestAllUserValues/recent
+=== RUN   TestAllUserValues/freq
+=== RUN   TestAllUserValues/info
+=== RUN   TestAllUserValues/align
+=== RUN   TestAllUserValues/view
+=== RUN   TestAllUserValues/seconds
+=== RUN   TestAllUserValues/badges
+=== RUN   TestAllUserValues/multi
+=== RUN   TestAllUserValues/search
+=== RUN   TestAllUserValues/combine
+=== RUN   TestAllUserValues/ads
+=== RUN   TestAllUserValues/personal
+=== RUN   TestAllUserValues/suggest
+=== RUN   TestAllUserValues/welcome
+=== RUN   TestAllUserValues/locktips
+=== RUN   TestAllUserValues/silent
+=== RUN   TestAllUserValues/settings
+=== RUN   TestAllUserValues/start
+=== RUN   TestAllUserValues/clip
+=== RUN   TestAllUserValues/typing
+=== RUN   TestAllUserValues/cloud
+=== RUN   TestAllUserValues/searchmsa
+=== RUN   TestAllUserValues/searchaad
+=== RUN   TestAllUserValues/speech
+=== RUN   TestAllUserValues/signinapps
+=== RUN   TestAllUserValues/folders
+=== RUN   TestAllUserValues/shake
+=== RUN   TestAllUserValues/peek
+=== RUN   TestAllUserValues/instant
+=== RUN   TestAllUserValues/widgets
+=== RUN   TestAllUserValues/alttab
+=== RUN   TestAllUserValues/searchlocal
+=== RUN   TestAllUserValues/ink
+=== RUN   TestAllUserValues/typingdata
+=== RUN   TestAllUserValues/searchhistory
+=== RUN   TestAllUserValues/jump
+=== RUN   TestAllUserValues/recommend
+=== RUN   TestAllUserValues/autoplay
+=== RUN   TestAllUserValues/flash
+=== RUN   TestAllUserValues/launch
+=== RUN   TestAllUserValues/driveletters
+=== RUN   TestAllUserValues/pane
+=== RUN   TestAllUserValues/screenclip
+=== RUN   TestAllUserValues/mousescroll
+=== RUN   TestAllUserValues/gamecursor
+=== RUN   TestAllUserValues/sticky
+=== RUN   TestAllUserValues/filterkeys
+=== RUN   TestAllUserValues/togglekeys
+=== RUN   TestAllUserValues/window
+=== RUN   TestAllUserValues/vrr
+=== RUN   TestAllUserValues/sync-theme
+=== RUN   TestAllUserValues/sync-browser
+=== RUN   TestAllUserValues/sync-access
+=== RUN   TestAllUserValues/sync-windows
+=== RUN   TestAllUserValues/sync-language
+=== RUN   TestAllUserValues/voice-off
+=== RUN   TestAllUserValues/feedback-off
+=== RUN   TestAllUserValues/lock-notify
+=== RUN   TestAllUserValues/show-hidden
+=== RUN   TestAllUserValues/show-path
+=== RUN   TestAllUserValues/drive-empty
+=== RUN   TestAllUserValues/compressed-color
+=== RUN   TestAllUserValues/no-previews
+=== RUN   TestAllUserValues/no-type-icons
+=== RUN   TestAllUserValues/show-desktop
+=== RUN   TestAllUserValues/last-window
+=== RUN   TestAllUserValues/clock-detail
+=== RUN   TestAllUserValues/taskbar-center
+=== RUN   TestAllUserValues/locate-cursor
+=== RUN   TestAllUserValues/visible-cursor
+=== RUN   TestAllUserValues/wheel-side
+=== RUN   TestAllUserValues/caret-wide
+=== RUN   TestAllUserValues/caret-steady
+=== RUN   TestAllUserValues/title-accent
+=== RUN   TestAllUserValues/wallpaper-quality
+=== RUN   TestAllUserValues/text-size
+=== RUN   TestAllUserValues/sense
+=== RUN   TestAllUserValues/wer
+=== RUN   TestAllUserValues/game-dvr
+=== RUN   TestAllUserValues/spotlight
+=== RUN   TestAllUserValues/preinstall
+=== RUN   TestAllUserValues/start-offers
+=== RUN   TestAllUserValues/settings-offers
+=== RUN   TestAllUserValues/contact-learning
+=== RUN   TestAllUserValues/sync-credentials
+=== RUN   TestAllUserValues/app-location
+=== RUN   TestAllUserValues/legacy-copilot
+=== RUN   TestAllUserValues/copilot-pane
+=== RUN   TestAllUserValues/search-web
+--- PASS: TestAllUserValues (1.51s)
+    --- PASS: TestAllUserValues/game (0.02s)
+    --- PASS: TestAllUserValues/capture (0.01s)
+    --- PASS: TestAllUserValues/history (0.01s)
+    --- PASS: TestAllUserValues/mic (0.02s)
+    --- PASS: TestAllUserValues/audio (0.02s)
+    --- PASS: TestAllUserValues/pad (0.01s)
+    --- PASS: TestAllUserValues/hints (0.01s)
+    --- PASS: TestAllUserValues/pointer (0.02s)
+    --- PASS: TestAllUserValues/accel (0.01s)
+    --- PASS: TestAllUserValues/trails (0.01s)
+    --- PASS: TestAllUserValues/snap (0.03s)
+    --- PASS: TestAllUserValues/wheel (0.01s)
+    --- PASS: TestAllUserValues/double (0.02s)
+    --- PASS: TestAllUserValues/hover (0.01s)
+    --- PASS: TestAllUserValues/delay (0.02s)
+    --- PASS: TestAllUserValues/rate (0.01s)
+    --- PASS: TestAllUserValues/glass (0.01s)
+    --- PASS: TestAllUserValues/animate (0.01s)
+    --- PASS: TestAllUserValues/drag (0.01s)
+    --- PASS: TestAllUserValues/menus (0.01s)
+    --- PASS: TestAllUserValues/shadow (0.01s)
+    --- PASS: TestAllUserValues/taskanim (0.01s)
+    --- PASS: TestAllUserValues/apps (0.01s)
+    --- PASS: TestAllUserValues/system (0.01s)
+    --- PASS: TestAllUserValues/accent (0.01s)
+    --- PASS: TestAllUserValues/expand (0.01s)
+    --- PASS: TestAllUserValues/ext (0.01s)
+    --- PASS: TestAllUserValues/hidden (0.01s)
+    --- PASS: TestAllUserValues/thumb (0.01s)
+    --- PASS: TestAllUserValues/checks (0.01s)
+    --- PASS: TestAllUserValues/status (0.01s)
+    --- PASS: TestAllUserValues/compact (0.01s)
+    --- PASS: TestAllUserValues/fullpath (0.02s)
+    --- PASS: TestAllUserValues/home (0.02s)
+    --- PASS: TestAllUserValues/sync (0.02s)
+    --- PASS: TestAllUserValues/recent (0.01s)
+    --- PASS: TestAllUserValues/freq (0.01s)
+    --- PASS: TestAllUserValues/info (0.01s)
+    --- PASS: TestAllUserValues/align (0.01s)
+    --- PASS: TestAllUserValues/view (0.01s)
+    --- PASS: TestAllUserValues/seconds (0.01s)
+    --- PASS: TestAllUserValues/badges (0.01s)
+    --- PASS: TestAllUserValues/multi (0.01s)
+    --- PASS: TestAllUserValues/search (0.01s)
+    --- PASS: TestAllUserValues/combine (0.01s)
+    --- PASS: TestAllUserValues/ads (0.01s)
+    --- PASS: TestAllUserValues/personal (0.01s)
+    --- PASS: TestAllUserValues/suggest (0.01s)
+    --- PASS: TestAllUserValues/welcome (0.01s)
+    --- PASS: TestAllUserValues/locktips (0.01s)
+    --- PASS: TestAllUserValues/silent (0.01s)
+    --- PASS: TestAllUserValues/settings (0.01s)
+    --- PASS: TestAllUserValues/start (0.02s)
+    --- PASS: TestAllUserValues/clip (0.01s)
+    --- PASS: TestAllUserValues/typing (0.02s)
+    --- PASS: TestAllUserValues/cloud (0.01s)
+    --- PASS: TestAllUserValues/searchmsa (0.01s)
+    --- PASS: TestAllUserValues/searchaad (0.02s)
+    --- PASS: TestAllUserValues/speech (0.02s)
+    --- PASS: TestAllUserValues/signinapps (0.01s)
+    --- PASS: TestAllUserValues/folders (0.01s)
+    --- PASS: TestAllUserValues/shake (0.01s)
+    --- PASS: TestAllUserValues/peek (0.01s)
+    --- PASS: TestAllUserValues/instant (0.01s)
+    --- PASS: TestAllUserValues/widgets (0.03s)
+    --- PASS: TestAllUserValues/alttab (0.01s)
+    --- PASS: TestAllUserValues/searchlocal (0.02s)
+    --- PASS: TestAllUserValues/ink (0.02s)
+    --- PASS: TestAllUserValues/typingdata (0.01s)
+    --- PASS: TestAllUserValues/searchhistory (0.02s)
+    --- PASS: TestAllUserValues/jump (0.01s)
+    --- PASS: TestAllUserValues/recommend (0.01s)
+    --- PASS: TestAllUserValues/autoplay (0.01s)
+    --- PASS: TestAllUserValues/flash (0.01s)
+    --- PASS: TestAllUserValues/launch (0.01s)
+    --- PASS: TestAllUserValues/driveletters (0.01s)
+    --- PASS: TestAllUserValues/pane (0.01s)
+    --- PASS: TestAllUserValues/screenclip (0.01s)
+    --- PASS: TestAllUserValues/mousescroll (0.01s)
+    --- PASS: TestAllUserValues/gamecursor (0.02s)
+    --- PASS: TestAllUserValues/sticky (0.02s)
+    --- PASS: TestAllUserValues/filterkeys (0.01s)
+    --- PASS: TestAllUserValues/togglekeys (0.01s)
+    --- PASS: TestAllUserValues/window (0.01s)
+    --- PASS: TestAllUserValues/vrr (0.01s)
+    --- PASS: TestAllUserValues/sync-theme (0.01s)
+    --- PASS: TestAllUserValues/sync-browser (0.01s)
+    --- PASS: TestAllUserValues/sync-access (0.01s)
+    --- PASS: TestAllUserValues/sync-windows (0.02s)
+    --- PASS: TestAllUserValues/sync-language (0.01s)
+    --- PASS: TestAllUserValues/voice-off (0.02s)
+    --- PASS: TestAllUserValues/feedback-off (0.01s)
+    --- PASS: TestAllUserValues/lock-notify (0.01s)
+    --- PASS: TestAllUserValues/show-hidden (0.01s)
+    --- PASS: TestAllUserValues/show-path (0.01s)
+    --- PASS: TestAllUserValues/drive-empty (0.01s)
+    --- PASS: TestAllUserValues/compressed-color (0.01s)
+    --- PASS: TestAllUserValues/no-previews (0.01s)
+    --- PASS: TestAllUserValues/no-type-icons (0.01s)
+    --- PASS: TestAllUserValues/show-desktop (0.01s)
+    --- PASS: TestAllUserValues/last-window (0.01s)
+    --- PASS: TestAllUserValues/clock-detail (0.01s)
+    --- PASS: TestAllUserValues/taskbar-center (0.01s)
+    --- PASS: TestAllUserValues/locate-cursor (0.01s)
+    --- PASS: TestAllUserValues/visible-cursor (0.01s)
+    --- PASS: TestAllUserValues/wheel-side (0.01s)
+    --- PASS: TestAllUserValues/caret-wide (0.01s)
+    --- PASS: TestAllUserValues/caret-steady (0.01s)
+    --- PASS: TestAllUserValues/title-accent (0.01s)
+    --- PASS: TestAllUserValues/wallpaper-quality (0.01s)
+    --- PASS: TestAllUserValues/text-size (0.01s)
+    --- PASS: TestAllUserValues/sense (0.01s)
+    --- PASS: TestAllUserValues/wer (0.01s)
+    --- PASS: TestAllUserValues/game-dvr (0.01s)
+    --- PASS: TestAllUserValues/spotlight (0.01s)
+    --- PASS: TestAllUserValues/preinstall (0.01s)
+    --- PASS: TestAllUserValues/start-offers (0.01s)
+    --- PASS: TestAllUserValues/settings-offers (0.01s)
+    --- PASS: TestAllUserValues/contact-learning (0.01s)
+    --- PASS: TestAllUserValues/sync-credentials (0.02s)
+    --- PASS: TestAllUserValues/app-location (0.01s)
+    --- PASS: TestAllUserValues/legacy-copilot (0.01s)
+    --- PASS: TestAllUserValues/copilot-pane (0.01s)
+    --- PASS: TestAllUserValues/search-web (0.01s)
+=== RUN   TestNestedFiles
+--- PASS: TestNestedFiles (0.02s)
+=== RUN   TestAppActionLifecycle
+=== RUN   TestAppActionLifecycle/start-discord
+=== RUN   TestAppActionLifecycle/start-steam
+=== RUN   TestAppActionLifecycle/start-spotify
+=== RUN   TestAppActionLifecycle/start-epic
+=== RUN   TestAppActionLifecycle/start-battle
+=== RUN   TestAppActionLifecycle/start-riot
+=== RUN   TestAppActionLifecycle/start-gog
+=== RUN   TestAppActionLifecycle/start-ea
+=== RUN   TestAppActionLifecycle/start-zoom
+=== RUN   TestAppActionLifecycle/gpu-fortnite
+=== RUN   TestAppActionLifecycle/fs-fortnite
+=== RUN   TestAppActionLifecycle/gpu-roblox
+=== RUN   TestAppActionLifecycle/fs-roblox
+=== RUN   TestAppActionLifecycle/gpu-cs2
+=== RUN   TestAppActionLifecycle/fs-cs2
+=== RUN   TestAppActionLifecycle/gpu-valorant
+=== RUN   TestAppActionLifecycle/fs-valorant
+--- PASS: TestAppActionLifecycle (0.30s)
+    --- PASS: TestAppActionLifecycle/start-discord (0.02s)
+    --- PASS: TestAppActionLifecycle/start-steam (0.02s)
+    --- PASS: TestAppActionLifecycle/start-spotify (0.02s)
+    --- PASS: TestAppActionLifecycle/start-epic (0.02s)
+    --- PASS: TestAppActionLifecycle/start-battle (0.02s)
+    --- PASS: TestAppActionLifecycle/start-riot (0.02s)
+    --- PASS: TestAppActionLifecycle/start-gog (0.02s)
+    --- PASS: TestAppActionLifecycle/start-ea (0.02s)
+    --- PASS: TestAppActionLifecycle/start-zoom (0.02s)
+    --- PASS: TestAppActionLifecycle/gpu-fortnite (0.02s)
+    --- PASS: TestAppActionLifecycle/fs-fortnite (0.01s)
+    --- PASS: TestAppActionLifecycle/gpu-roblox (0.03s)
+    --- PASS: TestAppActionLifecycle/fs-roblox (0.01s)
+    --- PASS: TestAppActionLifecycle/gpu-cs2 (0.01s)
+    --- PASS: TestAppActionLifecycle/fs-cs2 (0.01s)
+    --- PASS: TestAppActionLifecycle/gpu-valorant (0.02s)
+    --- PASS: TestAppActionLifecycle/fs-valorant (0.01s)
+=== RUN   TestApplicationGuards
+--- PASS: TestApplicationGuards (0.08s)
+=== RUN   TestExecutableDetection
+--- PASS: TestExecutableDetection (0.03s)
+=== RUN   TestDriveArgument
+--- PASS: TestDriveArgument (0.00s)
+=== RUN   TestExistingLocationPermission
+--- PASS: TestExistingLocationPermission (0.02s)
+=== RUN   TestSystemControls
+=== RUN   TestSystemControls/widgets-panel
+=== RUN   TestSystemControls/activity
+=== RUN   TestSystemControls/background
+=== RUN   TestSystemControls/diagnostic-data
+=== RUN   TestSystemControls/peer
+=== RUN   TestSystemControls/web-results
+=== RUN   TestSystemControls/search-location
+=== RUN   TestSystemControls/cortana
+=== RUN   TestSystemControls/recall
+=== RUN   TestSystemControls/clicktodo
+=== RUN   TestSystemControls/paint
+=== RUN   TestSystemControls/notepad
+=== RUN   TestSystemControls/edge-compose
+=== RUN   TestSystemControls/xbox
+=== RUN   TestSystemControls/telemetry-services
+=== RUN   TestSystemControls/indexing
+=== RUN   TestSystemControls/diagnostics
+=== RUN   TestSystemControls/diagtrack
+=== RUN   TestSystemControls/wap
+=== RUN   TestSystemControls/pca
+=== RUN   TestSystemControls/sysmain
+=== RUN   TestSystemControls/wsearch
+=== RUN   TestSystemControls/dps
+=== RUN   TestSystemControls/wdi
+=== RUN   TestSystemControls/wdisystem
+=== RUN   TestSystemControls/maps
+=== RUN   TestSystemControls/printnotify
+=== RUN   TestSystemControls/qwave
+=== RUN   TestSystemControls/sharing
+=== RUN   TestSystemControls/ssdp
+=== RUN   TestSystemControls/upnp
+=== RUN   TestSystemControls/insider
+=== RUN   TestSystemControls/fax
+=== RUN   TestSystemControls/tablet
+=== RUN   TestSystemControls/aihost
+=== RUN   TestSystemControls/ntfs-short
+=== RUN   TestSystemControls/ntfs-access
+--- PASS: TestSystemControls (0.00s)
+    --- PASS: TestSystemControls/widgets-panel (0.00s)
+    --- PASS: TestSystemControls/activity (0.00s)
+    --- PASS: TestSystemControls/background (0.00s)
+    --- PASS: TestSystemControls/diagnostic-data (0.00s)
+    --- PASS: TestSystemControls/peer (0.00s)
+    --- PASS: TestSystemControls/web-results (0.00s)
+    --- PASS: TestSystemControls/search-location (0.00s)
+    --- PASS: TestSystemControls/cortana (0.00s)
+    --- PASS: TestSystemControls/recall (0.00s)
+    --- PASS: TestSystemControls/clicktodo (0.00s)
+    --- PASS: TestSystemControls/paint (0.00s)
+    --- PASS: TestSystemControls/notepad (0.00s)
+    --- PASS: TestSystemControls/edge-compose (0.00s)
+    --- PASS: TestSystemControls/xbox (0.00s)
+    --- PASS: TestSystemControls/telemetry-services (0.00s)
+    --- PASS: TestSystemControls/indexing (0.00s)
+    --- PASS: TestSystemControls/diagnostics (0.00s)
+    --- PASS: TestSystemControls/diagtrack (0.00s)
+    --- PASS: TestSystemControls/wap (0.00s)
+    --- PASS: TestSystemControls/pca (0.00s)
+    --- PASS: TestSystemControls/sysmain (0.00s)
+    --- PASS: TestSystemControls/wsearch (0.00s)
+    --- PASS: TestSystemControls/dps (0.00s)
+    --- PASS: TestSystemControls/wdi (0.00s)
+    --- PASS: TestSystemControls/wdisystem (0.00s)
+    --- PASS: TestSystemControls/maps (0.00s)
+    --- PASS: TestSystemControls/printnotify (0.00s)
+    --- PASS: TestSystemControls/qwave (0.00s)
+    --- PASS: TestSystemControls/sharing (0.00s)
+    --- PASS: TestSystemControls/ssdp (0.00s)
+    --- PASS: TestSystemControls/upnp (0.00s)
+    --- PASS: TestSystemControls/insider (0.00s)
+    --- PASS: TestSystemControls/fax (0.00s)
+    --- PASS: TestSystemControls/tablet (0.00s)
+    --- PASS: TestSystemControls/aihost (0.00s)
+    --- PASS: TestSystemControls/ntfs-short (0.00s)
+    --- PASS: TestSystemControls/ntfs-access (0.00s)
+=== RUN   TestServiceConstraints
+--- PASS: TestServiceConstraints (0.00s)
+=== RUN   TestPhotoNames
+--- PASS: TestPhotoNames (0.00s)
+=== RUN   TestGroupRecovery
+--- PASS: TestGroupRecovery (0.00s)
+=== RUN   TestSeparateAndGroupRestore
+--- PASS: TestSeparateAndGroupRestore (0.00s)
+=== RUN   TestCurrentGroupStatusWinsOverReceipt
+--- PASS: TestCurrentGroupStatusWinsOverReceipt (0.00s)
+=== RUN   TestRunningServiceWithDisabledStartup
+--- PASS: TestRunningServiceWithDisabledStartup (0.00s)
+=== RUN   TestTopology
+--- PASS: TestTopology (0.00s)
+PASS
+=== RUN   TestLocalClock
+    clock_windows_test.go:17: reported period in milliseconds 1 minimum request 1
+    clock_windows_test.go:23: {0 1.0758 1.5795 0.5794999999999999 96 }
+    clock_windows_test.go:23: {1 1.0744 1.1241 0.1241000000000001 96 }
+    clock_windows_test.go:23: {2 1.0754 1.1833 0.18330000000000002 96 }
+    clock_windows_test.go:23: {4 1.0749 1.1335 0.13349999999999995 96 }
+--- PASS: TestLocalClock (0.55s)
+=== RUN   TestTiming
+--- PASS: TestTiming (0.00s)
+=== RUN   TestAbort
+--- PASS: TestAbort (0.00s)
+PASS
+=== RUN   TestIntervals
+--- PASS: TestIntervals (0.00s)
+=== RUN   TestCapJitterAndMatching
+--- PASS: TestCapJitterAndMatching (0.00s)
+=== RUN   TestBadCSV
+--- PASS: TestBadCSV (0.00s)
+=== RUN   TestVerdict
+--- PASS: TestVerdict (0.00s)
+=== RUN   TestSpreadAndWarmup
+--- PASS: TestSpreadAndWarmup (0.00s)
+=== RUN   TestComparisonConditions
+--- PASS: TestComparisonConditions (0.00s)
+=== RUN   TestBudgetAccounting
+--- PASS: TestBudgetAccounting (0.00s)
+=== RUN   TestHistoryRoundTrip
+--- PASS: TestHistoryRoundTrip (0.01s)
+=== RUN   TestUnreadableHistory
+--- PASS: TestUnreadableHistory (0.01s)
+PASS
+=== RUN   TestMinimumSizeFitsWorkArea
+    display_windows_test.go:39: Tested 49 work area and scaling combinations including 1080p at 175%
+--- PASS: TestMinimumSizeFitsWorkArea (0.00s)
+=== RUN   TestMonitorWorkArea
+--- PASS: TestMonitorWorkArea (0.23s)
+=== RUN   TestZoomFollowsSnappedClient
+    display_windows_test.go:68: text 100%, half-screen 96 DPI, expanded 96 DPI
+    display_windows_test.go:68: text 150%, half-screen 125 DPI, expanded 144 DPI
+    display_windows_test.go:68: text 225%, half-screen 125 DPI, expanded 183 DPI
+    display_windows_test.go:68: text 100%, half-screen 96 DPI, expanded 96 DPI
+    display_windows_test.go:68: text 150%, half-screen 125 DPI, expanded 144 DPI
+    display_windows_test.go:68: text 225%, half-screen 125 DPI, expanded 183 DPI
+--- PASS: TestZoomFollowsSnappedClient (0.00s)
+=== RUN   TestIndependentDrafts
+--- PASS: TestIndependentDrafts (0.00s)
+=== RUN   TestEscapeDraftsAndFilters
+--- PASS: TestEscapeDraftsAndFilters (0.00s)
+=== RUN   TestTraversal
+--- PASS: TestTraversal (0.00s)
+=== RUN   TestStaleAndReturn
+--- PASS: TestStaleAndReturn (0.00s)
+=== RUN   TestActivationChar
+--- PASS: TestActivationChar (0.00s)
+=== RUN   TestPrimaryContrastAndOutline
+    focus_windows_test.go:63: c91a70 contrast 5.038
+    focus_windows_test.go:63: d01a72 contrast 4.781
+--- PASS: TestPrimaryContrastAndOutline (0.00s)
+=== RUN   TestRevealBoundaries
+--- PASS: TestRevealBoundaries (0.00s)
+=== RUN   TestAmbiguousActions
+--- PASS: TestAmbiguousActions (0.00s)
+=== RUN   TestKeyboardLayout
+    focus_windows_test.go:206: All pages rendered with unique controls
+    focus_windows_test.go:271: Dark and light contrast palette fixtures and cache resets passed
+    focus_windows_test.go:292: Drawn filter, card, queue, header and disabled controls agree after accepted scan results
+    focus_windows_test.go:413: Reached last of 500 drivers and 10000 temp files. Removal, reorder and replacement checks passed
+    focus_windows_test.go:517: GDI reflow retained the focused card at 100%, 125%, 150%, 200%, 225%
+--- PASS: TestKeyboardLayout (3.01s)
+=== RUN   TestReportedVsQueued
+--- PASS: TestReportedVsQueued (0.00s)
+=== RUN   TestRescanInvalidation
+--- PASS: TestRescanInvalidation (0.00s)
+=== RUN   TestSurfaceCoverage
+--- PASS: TestSurfaceCoverage (0.00s)
+=== RUN   TestSemanticsDisabledQueuedAndRescan
+--- PASS: TestSemanticsDisabledQueuedAndRescan (0.00s)
+=== RUN   TestMetadataOmitsStaleAndPlanIDs
+--- PASS: TestMetadataOmitsStaleAndPlanIDs (0.00s)
+=== RUN   TestTextScaleZoomStaysInsideWorkArea
+--- PASS: TestTextScaleZoomStaysInsideWorkArea (0.00s)
+=== RUN   TestRefitAfterMinimizeOrMaximize
+--- PASS: TestRefitAfterMinimizeOrMaximize (0.00s)
+=== RUN   TestSizeMessageKeepsTimerCancel
+--- PASS: TestSizeMessageKeepsTimerCancel (0.00s)
+=== RUN   TestReadTextPercent
+--- PASS: TestReadTextPercent (0.00s)
+=== RUN   TestContrastReadings
+--- PASS: TestContrastReadings (0.00s)
+PASS
+
+Everything is Ok
+
+Files: 9
+Size:       10883373
+Compressed: 4900116
+Payloads match.
+=== RUN   TestReadOnlyPowerShellFixtures
+--- PASS: TestReadOnlyPowerShellFixtures (1.17s)
+PASS
+ok  	nvme/internal/platform	1.169s
