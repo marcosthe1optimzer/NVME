@@ -1,0 +1,87 @@
+name: Verify and stage NVME 1.5.4
+
+on:
+  push:
+    branches: [release/verify-1.5.4]
+    paths: [.github/workflows/preview-1.5.4.yml]
+
+permissions: {}
+
+env:
+  BUNDLE: NVME-1.5.4-windows-x64-unsigned.zip
+  BUNDLE_SHA: 948b44e952e3dcba79f9cdee9344397722e3decfa9cd23ffb01d31e3d3b99fb6
+  SETUP_SHA: 9d3dc6c4fa30d911c20d4822128800d8b22931d85b7bbd123f48a1a9b00fe13e
+
+jobs:
+  inspect:
+    if: github.repository == 'marcosthe1optimzer/NVME'
+    runs-on: windows-2025
+    timeout-minutes: 8
+    permissions:
+      actions: read
+    steps:
+      - name: Retrieve the tested archive from main
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/18124479999/zip" > "$BUNDLE"
+          echo "$BUNDLE_SHA  $BUNDLE" | sha256sum -c -
+      - name: Check all embedded signatures and file hashes
+        shell: pwsh
+        run: |
+          Expand-Archive -LiteralPath $env:BUNDLE -DestinationPath package
+          $sums = Get-Content package/SHA256SUMS.txt
+          foreach ($name in 'NVME.exe','NVME-CLI.exe','NVME-Setup.exe') {
+            $file = Join-Path package $name
+            $digest = (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash
+            if ("$digest  $name" -notin $sums) { throw "Hash mismatch for $name" }
+            $signature = Get-AuthenticodeSignature -LiteralPath $file
+            Write-Host "$name  $digest  Authenticode $($signature.Status)"
+            if ($signature.Status -ne 'NotSigned') { throw "Unexpected signature result for $name" }
+          }
+          if ((Get-FileHash package/NVME-Setup.exe).Hash -ne $env:SETUP_SHA) { throw 'Wrong installer' }
+      - name: Test a fresh silent install and the installed catalog on a disposable runner
+        shell: pwsh
+        run: |
+          $target = Join-Path $env:RUNNER_TEMP 'NVME install check'
+          if (Test-Path $target) { throw 'Expected an unused destination' }
+          $p = Start-Process -FilePath .\package\NVME-Setup.exe -ArgumentList "/S /D=$target" -PassThru
+          if (-not $p.WaitForExit(90000)) { throw 'Setup timed out' }
+          if ($p.ExitCode -ne 0) { throw "Setup failed with exit code $($p.ExitCode)" }
+          foreach ($name in 'NVME.exe','NVME-CLI.exe','README.md') {
+            if ((Get-FileHash "$target\$name").Hash -ne (Get-FileHash "package\$name").Hash) {
+              throw "Installed file differs for $name"
+            }
+          }
+          if ((Get-FileHash "$target\LICENSE.txt").Hash -ne (Get-FileHash 'package\LICENSE').Hash) {
+            throw 'Installed license differs'
+          }
+          $cli = Join-Path $target 'NVME-CLI.exe'
+          $items = & $cli tweaks | Out-String | ConvertFrom-Json
+          if ($LASTEXITCODE -ne 0 -or $items.Count -ne 158) { throw 'Unexpected catalog' }
+          $profiles = & $cli profiles | Out-String | ConvertFrom-Json
+          if ($LASTEXITCODE -ne 0 -or $profiles.Count -ne 6) { throw 'Unexpected profiles' }
+          Write-Host 'Installed files match. Read 158 settings and six profiles.'
+  stage:
+    needs: inspect
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Attach only the verified files to the existing draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/releases/502123154" | jq -e '
+            .draft and .prerelease and .tag_name == "v1.5.4" and
+            .target_commitish == "3997eb591693c9671ada58b96aea054642f39a3e" and (.assets | length == 0)' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/18124479999/zip" > "$BUNDLE"
+          echo "$BUNDLE_SHA  $BUNDLE" | sha256sum -c -
+          unzip -p "$BUNDLE" NVME-Setup.exe > NVME-Setup.exe
+          echo "$SETUP_SHA  NVME-Setup.exe" | sha256sum -c -
+          sha256sum NVME-Setup.exe "$BUNDLE" > SHA256SUMS.txt
+          gh release upload v1.5.4 --repo "$GITHUB_REPOSITORY" NVME-Setup.exe "$BUNDLE" SHA256SUMS.txt
